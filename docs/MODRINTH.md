@@ -25,7 +25,7 @@ Los mensajes para los autores están en `MENSAJES_LICENCIAS.md` (fuera de los re
 | Loader | Fabric |
 | Minecraft | 26.3 |
 | Entorno | Solo cliente / Client only |
-| Licencia del código | MIT |
+| Licencia del código | GPL-3.0-or-later (con excepción para Minecraft y las DLL de AMD) |
 | Código fuente | https://github.com/SugarSV11/FSR4.1-Minecraft-RDNA4 |
 | Issues | https://github.com/SugarSV11/FSR4.1-Minecraft-RDNA4/issues |
 | Versión | 1.0.0-beta.2 (canal: beta) |
@@ -69,7 +69,7 @@ Instala Minecraft 26.3 con Fabric Loader 0.19.5 y pon el jar en `mods/`. Teclas:
 Las mediciones están en el repositorio. La comparación contra el juego sin el mod está **pendiente de medir**.
 
 ## Licencias
-Código del mod: MIT. AMD FidelityFX/FSR pertenece a AMD. Los mods incluidos conservan su licencia (ver el repositorio).
+Código del mod: GPL-3.0-or-later, con excepción para enlazar con Minecraft y las DLL de AMD. AMD FidelityFX/FSR pertenece a AMD. Los mods incluidos conservan su licencia (ver el repositorio).
 
 ---
 
@@ -91,7 +91,7 @@ Install Minecraft 26.3 with Fabric Loader 0.19.5 and put the jar in `mods/`. Key
 Measurements are in the repository. The comparison against the game without the mod is **pending measurement**.
 
 ## Licences
-Mod code: MIT. AMD FidelityFX/FSR belongs to AMD. Bundled mods keep their own licences (see the repository).
+Mod code: GPL-3.0-or-later, with an exception for linking with Minecraft and the AMD DLLs. AMD FidelityFX/FSR belongs to AMD. Bundled mods keep their own licences (see the repository).
 ````
 
 ## Pasos / Steps

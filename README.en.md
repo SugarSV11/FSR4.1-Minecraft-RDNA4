@@ -9,7 +9,7 @@
 ![GPU](https://img.shields.io/badge/GPU-RDNA%204-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
 ![Windows](https://img.shields.io/badge/OS-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Status](https://img.shields.io/badge/status-BETA%201.0.0--beta.2-orange?style=for-the-badge)
-![License](https://img.shields.io/badge/code-MIT-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/code-GPL--3.0--or--later-blue?style=for-the-badge)
 
 **[⬇️ Download the .jar (Releases)](../../releases/latest)**
 
@@ -88,4 +88,4 @@ cd fabric && gradlew.bat allInOneJar   # all-in-one jar
 
 ## 📜 Licences
 
-Code in this repository: [MIT](LICENSE). AMD FidelityFX / FSR belongs to AMD. Bundled mods keep their own licences.
+Code in this repository: GPL-3.0-or-later ([`LICENSE`](LICENSE)) with an exception allowing linking with Minecraft and the AMD FidelityFX DLLs ([`LICENSE-EXCEPTION.txt`](LICENSE-EXCEPTION.txt)); copyright © 2026 SugarSV11. Releases up to v1.0.0-beta.2 were MIT. Code layout: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) (Spanish). History: [`CHANGELOG.md`](CHANGELOG.md). AMD FidelityFX / FSR belongs to AMD. Bundled mods keep their own licences.

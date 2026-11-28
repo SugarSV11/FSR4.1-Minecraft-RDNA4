@@ -9,7 +9,7 @@
 ![GPU](https://img.shields.io/badge/GPU-RDNA%204-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
 ![Windows](https://img.shields.io/badge/SO-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Estado](https://img.shields.io/badge/estado-BETA%201.0.0--beta.2-orange?style=for-the-badge)
-![Licencia](https://img.shields.io/badge/c%C3%B3digo-MIT-blue?style=for-the-badge)
+![Licencia](https://img.shields.io/badge/c%C3%B3digo-GPL--3.0--or--later-blue?style=for-the-badge)
 
 **[⬇️ Descargar el .jar (Releases)](../../releases/latest)**
 
@@ -133,7 +133,8 @@ Más detalle técnico (arquitectura, diseño, benchmarks) en [`docs/`](docs/) y 
 
 ## 📜 Licencias y créditos
 
-- El **código de este repositorio** es [MIT](LICENSE).
+- El **código de este repositorio** es GPL-3.0-or-later ([`LICENSE`](LICENSE)), con una excepción que permite enlazarlo con Minecraft y con las DLL de AMD FidelityFX ([`LICENSE-EXCEPTION.txt`](LICENSE-EXCEPTION.txt)). Copyright © 2026 SugarSV11. Hasta la v1.0.0-beta.2 incluida se publicó bajo MIT; el cambio se aplica desde la siguiente versión.
+- Arquitectura del código: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · Historial: [`CHANGELOG.md`](CHANGELOG.md).
 - **AMD FidelityFX / FSR** pertenece a AMD y se usa a través de sus librerías oficiales.
 - Los mods incluidos en el jar son de sus respectivos autores y conservan **sus propias licencias** (ver [`THIRD_PARTY_LICENSES/`](THIRD_PARTY_LICENSES/)). Si eres autor de alguno y prefieres que no se redistribuya, abre un issue y se retirará.
 

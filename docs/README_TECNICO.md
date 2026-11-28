@@ -84,7 +84,7 @@ Minecraft-FSR4-Source-Code/
 │   ├── TEST_RESULTS.md        # Resultados de tests
 │   └── evidence/              # Evidencia cruda (logs, CSV, capturas)
 ├── CMakeLists.txt             # Build nativo (libfsr4linux.so + tests)
-├── LICENSE                    # MIT License
+├── LICENSE                    # GPL-3.0-or-later (+ LICENSE-EXCEPTION.txt)
 └── uncommitted-changes-*.patch # Cambios sin commit de ramas originales
 ```
 
@@ -357,7 +357,7 @@ BETA1_DIST_DIR=~/dist ./scripts/package-beta1.sh
 
 | Componente | Licencia | Archivo |
 |------------|----------|---------|
-| **Código del mod (Java, C++, shaders, scripts, docs)** | MIT | `LICENSE` |
+| **Código del mod (Java, C++, shaders, scripts, docs)** | GPL-3.0-or-later con excepción | `LICENSE`, `LICENSE-EXCEPTION.txt` |
 | **AMD FidelityFX SDK** | AMD FidelityFX License | No incluido (descarga separada) |
 | **GE-Proton / VKD3D-Proton** | LGPL-2.1+ / MIT | Sistema usuario |
 | **Fabric API / Loom / Minecraft** | Sus respectivas licencias | Dependencias Gradle |
