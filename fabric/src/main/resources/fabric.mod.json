@@ -7,7 +7,7 @@
 	"authors": [
 		"SugarSV11"
 	],
-	"license": "MIT",
+	"license": "GPL-3.0-or-later (with linking exception)",
 	"environment": "client",
 	"entrypoints": {
 		"preLaunch": [

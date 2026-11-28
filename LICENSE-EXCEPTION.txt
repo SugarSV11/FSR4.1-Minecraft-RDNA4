@@ -1,0 +1,32 @@
+Additional permission under GNU GPL version 3 section 7
+
+Copyright (C) 2026 SugarSV11
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version (see LICENSE).
+
+If you modify this Program, or any covered work, by linking or combining it
+with (a) Minecraft: Java Edition (or a modified version of it), and/or (b) the
+binary libraries of the AMD FidelityFX SDK (such as amd_fidelityfx_loader_dx12.dll,
+amd_fidelityfx_upscaler_dx12.dll and amd_fidelityfx_framegeneration_dx12.dll,
+or modified versions of them), containing parts covered by the terms of their
+respective licenses, the licensors of this Program grant you additional
+permission to convey the resulting work. Corresponding Source for a non-source
+form of such a combination shall not include the source code for the parts of
+Minecraft or of those AMD libraries used, but shall include the source code for
+the parts of this Program used.
+
+You may remove this additional permission from your copy, or from a modified
+version of this Program, if you wish.
+
+-------------------------------------------------------------------------------
+
+Permiso adicional según la sección 7 de la GNU GPL versión 3 (resumen no vinculante)
+
+Puedes enlazar o combinar este programa con Minecraft: Java Edition y con las
+bibliotecas binarias del AMD FidelityFX SDK, y distribuir el resultado, sin que
+la GPL te obligue a publicar el código de Minecraft ni el de esas bibliotecas.
+El código de este programa sigue siendo GPL-3.0-or-later. El texto en inglés de
+arriba es el que vale.
